@@ -785,6 +785,21 @@
    "best_minutes": null
   },
   {
+   "id": "lc-0217",
+   "type": "lc",
+   "title": "Contains Duplicate",
+   "path": "01-dsa-leetcode/01-arrays-hashing/0217-contains-duplicate.md",
+   "difficulty": "Easy",
+   "pattern": "arrays-hashing",
+   "tags": [
+    "arrays-hashing"
+   ],
+   "status": "learning",
+   "next_review": "2026-12-01",
+   "attempts": 1,
+   "best_minutes": 2.7
+  },
+  {
    "id": "lc-0231",
    "type": "lc",
    "title": "Power of Two",
@@ -1328,7 +1343,7 @@
   }
  ],
  "weakness": {
-  "arrays-hashing": 0.167,
+  "arrays-hashing": 0.056,
   "two-pointers": 0.316,
   "sliding-window": 0.344,
   "stack": 0.371,

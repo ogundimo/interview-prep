@@ -19,7 +19,7 @@ Solutions sorted by **pattern**, in [NeetCode roadmap](https://neetcode.io/roadm
 <!-- prep:index:start -->
 | # | Pattern | Entries | NeetCode 150 | Median time | Within target | Weakness |
 |---:|---|---:|---|---:|---:|---:|
-| 01 | [Arrays & Hashing](01-arrays-hashing/README.md) | 8 | `###.......` 3/9 | 18m | 83% | 0.17 |
+| 01 | [Arrays & Hashing](01-arrays-hashing/README.md) | 9 | `####......` 4/9 | 16m | 86% | 0.06 |
 | 02 | [Two Pointers](02-two-pointers/README.md) | 13 | `########..` 4/5 | 46m | 0% | 0.32 |
 | 03 | [Sliding Window](03-sliding-window/README.md) | 4 | `###.......` 2/6 | 28m | 50% | 0.34 |
 | 04 | [Stack](04-stack/README.md) | 4 | `###.......` 2/7 | 30m | 33% | 0.37 |
