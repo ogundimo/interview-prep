@@ -3,11 +3,11 @@
 My technical interview preparation in one place: LeetCode by pattern, system design, online assessments, behavioral stories, CS fundamentals and mock interviews. Every attempt is **timed** and scheduled for **spaced-repetition review**, and this dashboard is regenerated from the data on every push and once a day.
 
 <!-- prep:dashboard:start -->
-![solved](https://img.shields.io/badge/solved-71-2a78d6?style=flat-square) ![NeetCode 150](https://img.shields.io/badge/NeetCode_150-25%2F150-6250d6?style=flat-square) ![due today](https://img.shields.io/badge/due_today-54-eb6834?style=flat-square) ![within target](https://img.shields.io/badge/within_target-52%25-1baf7a?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--11--28-52514e?style=flat-square)
+![solved](https://img.shields.io/badge/solved-72-2a78d6?style=flat-square) ![NeetCode 150](https://img.shields.io/badge/NeetCode_150-26%2F150-6250d6?style=flat-square) ![due today](https://img.shields.io/badge/due_today-54-eb6834?style=flat-square) ![within target](https://img.shields.io/badge/within_target-53%25-1baf7a?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--11--28-52514e?style=flat-square)
 
 | Solved | Easy / Med / Hard | NeetCode 150 | Due today | Overdue | Avg time vs target | Next mock | Next interview |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **71** | 53 / 17 / 1 | `##........` 25 | **3** | 51 | 0.96x target (29 timed) | none scheduled | none yet |
+| **72** | 54 / 17 / 1 | `##........` 26 | **3** | 51 | 0.93x target (30 timed) | none scheduled | none yet |
 
 ### Focus next
 
@@ -43,17 +43,17 @@ My technical interview preparation in one place: LeetCode by pattern, system des
 
 | Difficulty | Target | Attempts | Average | Median | Within target | First try avg | Review avg |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Easy | 15m | 2 | 7.5m | 7.5m | 100% | 9.0m | 6.0m |
+| Easy | 15m | 3 | 5.9m | 6.0m | 100% | 5.8m | 6.0m |
 | Medium | 25m | 23 | 24m | 23m | 57% | 28m | 21m |
 | Hard | 40m | 4 | 48m | 49m | 0% | 54m | 44m |
 
 | Last 4 weeks | Nov 02 | Nov 09 | Nov 16 | Nov 23 |
 |---|---:|---:|---:|---:|
-| New solved | 1 | 3 | 0 | 0 |
+| New solved | 1 | 3 | 0 | 1 |
 | Reviews | 7 | 5 | 0 | 0 |
-| Avg time | 24m | 34m | - | - |
-| Median time / target | 1.12x | 1.12x | - | - |
-| Within target | 44% | 33% | - | - |
+| Avg time | 24m | 34m | - | 2.7m |
+| Median time / target | 1.12x | 1.12x | - | 0.18x |
+| Within target | 44% | 33% | - | 100% |
 
 <p><img src="assets/charts/time-trend.svg" alt="Solve time vs target by week" width="49%"> <img src="assets/charts/solved-per-week.svg" alt="New problems solved per week" width="49%"></p>
 <p><img src="assets/charts/first-vs-review.svg" alt="First attempt vs review time by pattern" width="49%"></p>
@@ -63,7 +63,7 @@ My technical interview preparation in one place: LeetCode by pattern, system des
 
 | Pattern | Solved | NeetCode 150 | Avg | Median | Within target | First / review | Weakness |
 |---|---:|---|---:|---:|---:|---|---:|
-| [Arrays & Hashing](01-dsa-leetcode/01-arrays-hashing/README.md) | 8 | `###.......` 3/9 | 18m | 18m | 83% | 24m / 15m | 0.17 |
+| [Arrays & Hashing](01-dsa-leetcode/01-arrays-hashing/README.md) | 9 | `####......` 4/9 | 16m | 16m | 86% | 17m / 15m | 0.06 |
 | [Two Pointers](01-dsa-leetcode/02-two-pointers/README.md) | 13 | `########..` 4/5 | 46m | 46m | 0% | 52m / 41m | 0.32 |
 | [Sliding Window](01-dsa-leetcode/03-sliding-window/README.md) | 4 | `###.......` 2/6 | 31m | 28m | 50% | 43m / 25m | 0.34 |
 | [Stack](01-dsa-leetcode/04-stack/README.md) | 4 | `###.......` 2/7 | 28m | 30m | 33% | 33m / 25m | 0.37 |
@@ -109,7 +109,7 @@ Design questions: **1** · Concept notes: **2** · OA attempts: **1** · STAR st
 <!-- prep:map:start -->
 ```text
 interview-prep/
-├── 01-dsa-leetcode/         LeetCode by pattern (72 problems)
+├── 01-dsa-leetcode/         LeetCode by pattern (73 problems)
 ├── 02-system-design/        concepts/, questions/, ood/ (2 entries)
 ├── 03-online-assessments/   timed OAs by platform (1)
 ├── 04-behavioral/           STAR stories by theme (1)

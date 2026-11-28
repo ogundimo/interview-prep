@@ -4,7 +4,7 @@
 
 > Count, group or look up in O(1). Signals: *duplicates, anagram, frequency, seen before*.
 
-**NeetCode 150:** 3/9 · **Entries here:** 8 · **Weakness score:** 0.17 (untouched 22d)
+**NeetCode 150:** 4/9 · **Entries here:** 9 · **Weakness score:** 0.06
 
 ## Problems
 
@@ -13,6 +13,7 @@
 | 1 | [Two Sum](0001-two-sum.md)<br><sub>cpp</sub> | Easy | legacy (untimed) | 1 | - | 15m | 2026-11-16 |  |
 | 49 | [Group Anagrams](0049-group-anagrams.md) <sub>sample</sub><br><sub>python</sub> | Medium | **mastered** | 3 | 11m | 25m | 2026-12-23 | Anagrams share a letter-count signature; use the 26-count tuple as a dict key. |
 | 58 | [Length of Last Word](0058-length-of-last-word.md)<br><sub>python</sub> | Easy | legacy (untimed) | 1 | - | 15m | 2026-11-24 |  |
+| 217 | [Contains Duplicate](0217-contains-duplicate.md)<br><sub>python</sub> | Easy | learning | 1 | 2.7m | 15m | 2026-12-01 |  |
 | 347 | [Top K Frequent Elements](0347-top-k-frequent-elements.md) <sub>sample</sub><br><sub>python</sub> | Medium | **mastered** | 3 | 16m | 25m | 2027-01-05 | Frequencies are bounded by n, so bucket by frequency and read buckets from high to low: O(n). |
 | 933 | [Number of Recent Calls](0933-number-of-recent-calls.md)<br><sub>java</sub> | Easy | legacy (untimed) | 1 | - | 15m | 2026-12-03 |  |
 | 961 | [N-Repeated Element in Size 2N Array](0961-n-repeated-element-in-size-2n-array.md)<br><sub>python</sub> | Easy | legacy (untimed) | 1 | - | 15m | 2026-12-03 |  |
@@ -20,11 +21,10 @@
 | 1732 | [Find the Highest Altitude](1732-find-the-highest-altitude.md)<br><sub>java</sub> | Easy | legacy (untimed) | 1 | - | 15m | 2026-12-04 |  |
 
 <details>
-<summary>NeetCode 150 still to do (6)</summary>
+<summary>NeetCode 150 still to do (5)</summary>
 
 | # | Problem | Diff | Start with |
 |---:|---|---|---|
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | `prep new lc 217` |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | `prep new lc 242` |
 | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) (premium) | Medium | `prep new lc 271` |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | `prep new lc 238` |

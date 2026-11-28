@@ -22,7 +22,7 @@ LISTS_DIR = DATA / "problem-lists"
 ATTEMPT_FIELDS = ["id", "date", "minutes", "outcome", "grade", "lang", "source", "phases", "note"]
 OUTCOMES = ("solved", "hints", "failed")
 GRADES = ("again", "hard", "good", "easy")
-TIMED_SOURCES = ("timer", "manual")
+TIMED_SOURCES = ("timer", "manual", "addon")
 
 # Section folders, in study order.
 SECTIONS = {

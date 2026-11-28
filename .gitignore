@@ -9,3 +9,6 @@ build/
 *.class
 *.exe
 *.out
+# signed add-on builds
+scripts/lc-timer-addon/web-ext-artifacts/
+scripts/lc-timer-addon/.amo-upload-uuid

@@ -171,7 +171,13 @@ def cmd_next(a):
 
 
 def cmd_import(a):
-    from .importer import run
+    from .importer import run, run_timer
+    if a.timer:
+        n = run_timer(a.timer, online=not a.offline, dry=a.dry_run, assume=a.yes)
+        if not a.dry_run and n:
+            from .build import build
+            build()
+        return
     run(sync=a.sync, remote=a.remote, online=not a.offline, dry=a.dry_run)
     if not a.dry_run:
         from .build import build
@@ -382,7 +388,9 @@ def main(argv=None):
     sub.add_parser("plan", help="print the next-7-days plan").set_defaults(fn=cmd_plan)
     sub.add_parser("next", help="what to do today").set_defaults(fn=cmd_next)
 
-    s = sub.add_parser("import", help="pull solutions from your LeetHub repo")
+    s = sub.add_parser("import", help="pull solutions from your LeetHub repo, or add-on times with --timer FILE")
+    s.add_argument("--timer", metavar="FILE", help="import attempts exported by the Firefox LC Timer add-on")
+    s.add_argument("--yes", "-y", action="store_true", help="--timer: accept suggested grades, no prompts")
     s.add_argument("--sync", action="store_true", help="git pull the LeetHub repo first")
     s.add_argument("--remote", action="store_true", help="use a temporary clone (CI)")
     s.add_argument("--offline", action="store_true", help="do not call the LeetCode API")
