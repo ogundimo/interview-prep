@@ -1,4 +1,5 @@
-"""`prep import`: pull solutions from a LeetHub-synced repo and link them to timed attempts.
+"""`prep import`: pull solutions from a LeetHub-synced repo and link them to timed attempts,
+or (`--timer FILE`) add attempts timed by the Firefox add-on in scripts/lc-timer-addon/.
 
 LeetHub layout: <NNNN>-<slug>/<NNNN>-<slug>.<ext> + README.md (problem statement).
 LeetHub's NNNN is sometimes LeetCode's internal id, not the public number, so
@@ -8,13 +9,14 @@ Problem statements are not copied (only a link).
 from __future__ import annotations
 
 import datetime as dt
+import json
 import os
 import re
 import subprocess
 from pathlib import Path
 
-from .core import (DATA, ROOT, append_attempt, load_config, load_items, load_problem_list, read_frontmatter,
-                   write_entry)
+from .core import (DATA, ROOT, append_attempt, is_timed, load_config, load_items, load_problem_list,
+                   read_attempts, read_frontmatter, rel, write_entry)
 from .entries import add_solution_file, create_lc, lc_lookup, pattern_from_topics
 
 DIR_RE = re.compile(r"^(\d{4})-([a-z0-9-]+)$")
@@ -153,3 +155,105 @@ def run(sync: bool = False, remote: bool = False, online: bool = True, dry: bool
         print(f"import: {created} new entries, {updated} solution files written, "
               f"{new_rows} untimed attempts added, {linked} commits already tracked")
     return created + updated + new_rows
+
+
+# ---------------------------------------------------------------- Firefox add-on export
+
+ADDON_OUTCOMES = {"solved": "solved", "accepted": "solved", "hints": "hints",
+                  "attempted": "failed", "gave-up": "failed", "failed": "failed"}
+ADDON_NOTES = {"attempted": "not accepted", "gave-up": "gave up"}
+ADDON_LANGS = {"python3": "python", "python": "python", "java": "java", "cpp": "cpp", "c++": "cpp"}
+ADDON_KEY_RE = re.compile(r"addon start=([^\s,]+)")
+
+
+def _addon_number(rec: dict, plist: dict, by_slug: dict, online: bool) -> int | None:
+    qid = str(rec.get("questionId") or "")
+    if qid.isdigit():
+        return int(qid)
+    slug = rec.get("slug")
+    if slug in plist:
+        return plist[slug]["number"]
+    if slug in by_slug and by_slug[slug].meta.get("number"):
+        return int(by_slug[slug].meta["number"])
+    info = lc_lookup(slug, online) if slug else None
+    return info.get("number") if info else None
+
+
+def run_timer(file: str, online: bool = True, dry: bool = False, assume: bool = False) -> int:
+    """Append add-on attempts through timer.record (same grading prompts and SRS as `prep stop`).
+
+    Missing entries are created like `prep new lc <n>`. The add-on start time is kept in the note
+    (`addon start=<ISO>`); a record whose id + start is already logged is skipped, so re-importing
+    the same file is safe.
+    """
+    from .entries import create_lc
+    from .srs import suggest_grade
+    from .timer import record
+    data = json.loads(Path(file).read_text(encoding="utf-8"))
+    records = data.get("records", []) if isinstance(data, dict) else data
+    cfg = load_config()
+    plist = {p["slug"]: p for p in load_problem_list()}
+    items = load_items()
+    by_slug = {it.meta.get("slug"): it for it in items.values() if it.type == "lc"}
+    seen = set()
+    for row in read_attempts():
+        m = ADDON_KEY_RE.search(row.get("note") or "")
+        if m:
+            seen.add((row["id"], m.group(1)))
+    added = created = dupes = skipped = 0
+    for rec in sorted(records, key=lambda r: str(r.get("start") or "")):
+        slug, start, raw = rec.get("slug"), rec.get("start"), rec.get("outcome")
+        try:
+            minutes = round(float(rec.get("minutes")), 1)
+            date = rec.get("date") or str(start)[:10]
+            dt.date.fromisoformat(date)
+        except (TypeError, ValueError):
+            minutes = date = None
+        outcome = ADDON_OUTCOMES.get(raw)
+        if not slug or not start or minutes is None or minutes <= 0 or not outcome:
+            print(f"skip: incomplete record {slug or '?'} @ {start or '?'} (minutes={rec.get('minutes')!r}, "
+                  f"outcome={raw!r})")
+            skipped += 1
+            continue
+        number = _addon_number(rec, plist, by_slug, online)
+        if number is None:
+            print(f"skip: {slug}: problem number unknown (not in the export, NeetCode 150 or the cache). "
+                  f"Run `prep new lc <number> \"Title\"` first, then re-import.")
+            skipped += 1
+            continue
+        it = items.get(f"lc-{number:04d}") or by_slug.get(slug)
+        iid = it.id if it else f"lc-{number:04d}"
+        if (iid, start) in seen:
+            dupes += 1
+            continue
+        seen.add((iid, start))
+        lang_raw = (rec.get("lang") or "").lower()
+        lang = ADDON_LANGS.get(lang_raw, lang_raw) or None
+        note = f"addon start={start}" + (f", {ADDON_NOTES[raw]}" if raw in ADDON_NOTES else "")
+        if dry:
+            if it is None:
+                what = f"new entry ({rec.get('title') or slug}, {rec.get('difficulty') or '?'})"
+                created += 1
+            else:
+                prev = [a["minutes"] for a in it.attempts if is_timed(a)]
+                target = it.target(cfg)
+                what = (f"{'review' if it.attempts else 'first attempt'}, target {target:g}m, suggested grade "
+                        f"{suggest_grade(outcome, minutes, target, min(prev) if prev else None)}")
+            print(f"{iid:<10} {date} {minutes:>5.1f} min  {outcome:<7} {lang or '-':<7} {what}")
+            added += 1
+            continue
+        if it is None:
+            path = create_lc(number, rec.get("title"), lang=lang if lang in cfg["langs"] else None,
+                             difficulty=rec.get("difficulty"), slug=slug, online=online)
+            print(f"Created {rel(path)}")
+            created += 1
+            items = load_items()
+            it = items[iid]
+            by_slug[slug] = it
+        record(it, minutes, outcome=outcome, lang=lang, date=date, source="addon", note=note, assume=assume)
+        items = load_items()
+        added += 1
+    verb = "would add" if dry else "added"
+    print(f"import --timer: {verb} {added} attempts ({created} new entries), {dupes} duplicates skipped, "
+          f"{skipped} invalid skipped")
+    return added

@@ -6,7 +6,7 @@
 
 | File | Edited by | Contents |
 |---|---|---|
-| [attempts.csv](attempts.csv) | `prep stop` / `prep log` / `prep import` | `id, date, minutes, outcome, grade, lang, source, phases, note`. `source` is `timer`, `manual`, `leethub` or `legacy`; only `timer` and `manual` count toward speed stats |
+| [attempts.csv](attempts.csv) | `prep stop` / `prep log` / `prep import` | `id, date, minutes, outcome, grade, lang, source, phases, note`. `source` is `timer`, `manual`, `addon` (Firefox add-on), `leethub` or `legacy`; only `timer`, `manual` and `addon` count toward speed stats |
 | [config.json](config.json) | you | Targets, intervals, mastery rule, weekly hours, new/review ratio, LeetHub location |
 | [interviews.csv](interviews.csv) | `prep interview` | Scheduled mocks and real interviews |
 | [problem-lists/neetcode150.csv](problem-lists/neetcode150.csv) | rarely | NeetCode 150: number, slug, title, difficulty, pattern, premium |
