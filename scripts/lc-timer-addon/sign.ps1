@@ -55,7 +55,12 @@ if ($LASTEXITCODE -ne 0) { throw "gh release create failed (exit $LASTEXITCODE)"
 
 $updatesPath = Join-Path $PSScriptRoot "updates.json"
 $updates = Get-Content -Raw $updatesPath | ConvertFrom-Json
-$entry = [pscustomobject]@{ version = $version; update_link = "https://github.com/$repo/releases/download/$tag/lc-timer-$version.xpi" }
+$minVersion = (Get-Content -Raw (Join-Path $PSScriptRoot "manifest.json") | ConvertFrom-Json).browser_specific_settings.gecko.strict_min_version
+$entry = [pscustomobject]@{
+    version = $version
+    update_link = "https://github.com/$repo/releases/download/$tag/lc-timer-$version.xpi"
+    applications = @{ gecko = @{ strict_min_version = $minVersion } }
+}
 $list = @($updates.addons.$addonId.updates | Where-Object { $_.version -ne $version }) + $entry
 $updates.addons.$addonId.updates = $list
 [IO.File]::WriteAllText($updatesPath, ($updates | ConvertTo-Json -Depth 6) + "`n", (New-Object Text.UTF8Encoding $false))
