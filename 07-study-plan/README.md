@@ -3,7 +3,7 @@
 [Home](../README.md) · [DSA](../01-dsa-leetcode/README.md) · [Mock interviews](../06-mock-interviews/README.md)
 
 <!-- prep:status:start -->
-**Today (2026-11-28):** 3 due, 51 overdue. This week: 0 new + 68 review slots (30% new). See [weekly-plan.md](weekly-plan.md).
+**Today (2026-11-29):** 3 due, 54 overdue. This week: 0 new + 69 review slots (30% new). See [weekly-plan.md](weekly-plan.md).
 <!-- prep:status:end -->
 
 | Document | What it is |
