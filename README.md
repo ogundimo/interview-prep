@@ -3,17 +3,17 @@
 My technical interview preparation in one place: LeetCode by pattern, system design, online assessments, behavioral stories, CS fundamentals and mock interviews. Every attempt is **timed** and scheduled for **spaced-repetition review**, and this dashboard is regenerated from the data on every push and once a day.
 
 <!-- prep:dashboard:start -->
-![solved](https://img.shields.io/badge/solved-71-2a78d6?style=flat-square) ![NeetCode 150](https://img.shields.io/badge/NeetCode_150-25%2F150-6250d6?style=flat-square) ![due today](https://img.shields.io/badge/due_today-57-eb6834?style=flat-square) ![within target](https://img.shields.io/badge/within_target-52%25-1baf7a?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--11--29-52514e?style=flat-square)
+![solved](https://img.shields.io/badge/solved-71-2a78d6?style=flat-square) ![NeetCode 150](https://img.shields.io/badge/NeetCode_150-25%2F150-6250d6?style=flat-square) ![due today](https://img.shields.io/badge/due_today-60-eb6834?style=flat-square) ![within target](https://img.shields.io/badge/within_target-52%25-1baf7a?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--11--30-52514e?style=flat-square)
 
 | Solved | Easy / Med / Hard | NeetCode 150 | Due today | Overdue | Avg time vs target | Next mock | Next interview |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **71** | 53 / 17 / 1 | `##........` 25 | **3** | 54 | 0.96x target (29 timed) | none scheduled | none yet |
+| **71** | 53 / 17 / 1 | `##........` 25 | **3** | 57 | 0.96x target (29 timed) | none scheduled | none yet |
 
 ### Focus next
 
-1. **[Graphs](01-dsa-leetcode/11-graphs/README.md)** (score 0.60): median 1.1x target, 100% of reviews regressed
-1. **[1-D Dynamic Programming](01-dsa-leetcode/13-1-d-dp/README.md)** (score 0.53): 50% fail/hint rate, median 1.3x target, untouched 21d
-1. **[Stack](01-dsa-leetcode/04-stack/README.md)** (score 0.37): median 1.2x target, untouched 24d
+1. **[Graphs](01-dsa-leetcode/11-graphs/README.md)** (score 0.61): median 1.1x target, 100% of reviews regressed
+1. **[1-D Dynamic Programming](01-dsa-leetcode/13-1-d-dp/README.md)** (score 0.53): 50% fail/hint rate, median 1.3x target, untouched 22d
+1. **[Stack](01-dsa-leetcode/04-stack/README.md)** (score 0.37): median 1.2x target, untouched 25d
 
 **Slowest patterns (median time / target):** 1-D Dynamic Programming 1.32x · Stack 1.18x · Two Pointers 1.16x
 
@@ -21,23 +21,23 @@ My technical interview preparation in one place: LeetCode by pattern, system des
 
 | Item | Type | Due | Last result |
 |---|---|---|---|
-| [160. Intersection of Two Linked Lists](01-dsa-leetcode/06-linked-list/0160-intersection-of-two-linked-lists.md) | lc | today | solved, - |
-| [231. Power of Two](01-dsa-leetcode/18-bit-manipulation/0231-power-of-two.md) | lc | today | solved, - |
-| [258. Add Digits](01-dsa-leetcode/17-math-geometry/0258-add-digits.md) | lc | today | solved, - |
+| [283. Move Zeroes](01-dsa-leetcode/02-two-pointers/0283-move-zeroes.md) | lc | today | solved, - |
+| [326. Power of Three](01-dsa-leetcode/17-math-geometry/0326-power-of-three.md) | lc | today | solved, - |
+| [342. Power of Four](01-dsa-leetcode/18-bit-manipulation/0342-power-of-four.md) | lc | today | solved, - |
 
-### Overdue (54)
+### Overdue (57)
 
 | Item | Type | Due | Last result |
 |---|---|---|---|
-| [739. Daily Temperatures](01-dsa-leetcode/04-stack/0739-daily-temperatures.md) | lc | 21d late | solved, 21m |
-| [704. Binary Search](01-dsa-leetcode/05-binary-search/0704-binary-search.md) | lc | 20d late | solved, 6.0m |
-| [322. Coin Change](01-dsa-leetcode/13-1-d-dp/0322-coin-change.md) | lc | 20d late | solved, 28m |
-| [42. Trapping Rain Water](01-dsa-leetcode/02-two-pointers/0042-trapping-rain-water.md) | lc | 16d late | solved, 41m |
-| [102. Binary Tree Level Order Traversal](01-dsa-leetcode/07-trees/0102-binary-tree-level-order-traversal.md) | lc | 16d late | solved, 13m |
-| [200. Number of Islands](01-dsa-leetcode/11-graphs/0200-number-of-islands.md) | lc | 16d late | needed hints, 28m |
-| [146. LRU Cache](01-dsa-leetcode/06-linked-list/0146-lru-cache.md) | lc | 15d late | solved, 23m |
-| [Caching](02-system-design/concepts/caching.md) | concept | 15d late | solved, 7.0m |
-| _+46 more:_ `prep due` | | | |
+| [739. Daily Temperatures](01-dsa-leetcode/04-stack/0739-daily-temperatures.md) | lc | 22d late | solved, 21m |
+| [704. Binary Search](01-dsa-leetcode/05-binary-search/0704-binary-search.md) | lc | 21d late | solved, 6.0m |
+| [322. Coin Change](01-dsa-leetcode/13-1-d-dp/0322-coin-change.md) | lc | 21d late | solved, 28m |
+| [42. Trapping Rain Water](01-dsa-leetcode/02-two-pointers/0042-trapping-rain-water.md) | lc | 17d late | solved, 41m |
+| [102. Binary Tree Level Order Traversal](01-dsa-leetcode/07-trees/0102-binary-tree-level-order-traversal.md) | lc | 17d late | solved, 13m |
+| [200. Number of Islands](01-dsa-leetcode/11-graphs/0200-number-of-islands.md) | lc | 17d late | needed hints, 28m |
+| [146. LRU Cache](01-dsa-leetcode/06-linked-list/0146-lru-cache.md) | lc | 16d late | solved, 23m |
+| [Caching](02-system-design/concepts/caching.md) | concept | 16d late | solved, 7.0m |
+| _+49 more:_ `prep due` | | | |
 
 ### Speed
 
@@ -47,13 +47,13 @@ My technical interview preparation in one place: LeetCode by pattern, system des
 | Medium | 25m | 23 | 24m | 23m | 57% | 28m | 21m |
 | Hard | 40m | 4 | 48m | 49m | 0% | 54m | 44m |
 
-| Last 4 weeks | Nov 02 | Nov 09 | Nov 16 | Nov 23 |
+| Last 4 weeks | Nov 09 | Nov 16 | Nov 23 | Nov 30 |
 |---|---:|---:|---:|---:|
-| New solved | 1 | 3 | 0 | 0 |
-| Reviews | 7 | 5 | 0 | 0 |
-| Avg time | 24m | 34m | - | - |
-| Median time / target | 1.12x | 1.12x | - | - |
-| Within target | 44% | 33% | - | - |
+| New solved | 3 | 0 | 0 | 0 |
+| Reviews | 5 | 0 | 0 | 0 |
+| Avg time | 34m | - | - | - |
+| Median time / target | 1.12x | - | - | - |
+| Within target | 33% | - | - | - |
 
 <p><img src="assets/charts/time-trend.svg" alt="Solve time vs target by week" width="49%"> <img src="assets/charts/solved-per-week.svg" alt="New problems solved per week" width="49%"></p>
 <p><img src="assets/charts/first-vs-review.svg" alt="First attempt vs review time by pattern" width="49%"></p>
@@ -64,16 +64,16 @@ My technical interview preparation in one place: LeetCode by pattern, system des
 | Pattern | Solved | NeetCode 150 | Avg | Median | Within target | First / review | Weakness |
 |---|---:|---|---:|---:|---:|---|---:|
 | [Arrays & Hashing](01-dsa-leetcode/01-arrays-hashing/README.md) | 8 | `###.......` 3/9 | 18m | 18m | 83% | 24m / 15m | 0.17 |
-| [Two Pointers](01-dsa-leetcode/02-two-pointers/README.md) | 13 | `########..` 4/5 | 46m | 46m | 0% | 52m / 41m | 0.32 |
+| [Two Pointers](01-dsa-leetcode/02-two-pointers/README.md) | 13 | `########..` 4/5 | 46m | 46m | 0% | 52m / 41m | 0.33 |
 | [Sliding Window](01-dsa-leetcode/03-sliding-window/README.md) | 4 | `###.......` 2/6 | 31m | 28m | 50% | 43m / 25m | 0.35 |
 | [Stack](01-dsa-leetcode/04-stack/README.md) | 4 | `###.......` 2/7 | 28m | 30m | 33% | 33m / 25m | 0.37 |
 | [Binary Search](01-dsa-leetcode/05-binary-search/README.md) | 4 | `#.........` 1/7 | 7.5m | 7.5m | 100% | 9.0m / 6.0m | 0.19 |
-| [Linked List](01-dsa-leetcode/06-linked-list/README.md) | 7 | `####......` 4/11 | 28m | 28m | 50% | 34m / 23m | 0.36 |
-| [Trees](01-dsa-leetcode/07-trees/README.md) | 14 | `###.......` 4/15 | 16m | 16m | 100% | 18m / 13m | 0.16 |
+| [Linked List](01-dsa-leetcode/06-linked-list/README.md) | 7 | `####......` 4/11 | 28m | 28m | 50% | 34m / 23m | 0.37 |
+| [Trees](01-dsa-leetcode/07-trees/README.md) | 14 | `###.......` 4/15 | 16m | 16m | 100% | 18m / 13m | 0.17 |
 | [Tries](01-dsa-leetcode/08-tries/README.md) | 1 | `..........` 0/3 | - | - | - | - | 0.20 |
 | [Heap / Priority Queue](01-dsa-leetcode/09-heap-priority-queue/README.md) | 0 | `..........` 0/7 | - | - | - | - | 0.20 |
 | [Backtracking](01-dsa-leetcode/10-backtracking/README.md) | 0 | `..........` 0/9 | - | - | - | - | 0.20 |
-| [Graphs](01-dsa-leetcode/11-graphs/README.md) | 1 | `#.........` 1/13 | 27m | 28m | 33% | 22m / 30m | 0.60 |
+| [Graphs](01-dsa-leetcode/11-graphs/README.md) | 1 | `#.........` 1/13 | 27m | 28m | 33% | 22m / 30m | 0.61 |
 | [Advanced Graphs](01-dsa-leetcode/12-advanced-graphs/README.md) | 0 | `..........` 0/6 | - | - | - | - | 0.20 |
 | [1-D Dynamic Programming](01-dsa-leetcode/13-1-d-dp/README.md) | 5 | `##........` 2/12 | 34m | 33m | 0% | 40m / 30m | 0.53 |
 | [2-D Dynamic Programming](01-dsa-leetcode/14-2-d-dp/README.md) | 0 | `..........` 0/11 | - | - | - | - | 0.20 |
