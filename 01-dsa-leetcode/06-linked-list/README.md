@@ -4,7 +4,7 @@
 
 > Pointer rewiring, fast/slow pointers, dummy heads. Signals: *cycle, middle, reverse, merge*.
 
-**NeetCode 150:** 4/11 · **Entries here:** 7 · **Weakness score:** 0.37 (median 1.1x target)
+**NeetCode 150:** 4/11 · **Entries here:** 7 · **Weakness score:** 0.38 (median 1.1x target, untouched 21d)
 
 ## Problems
 
