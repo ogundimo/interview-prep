@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "items": [
   {
    "id": "concept-caching",
@@ -1329,8 +1329,8 @@
  ],
  "weakness": {
   "arrays-hashing": 0.167,
-  "two-pointers": 0.335,
-  "sliding-window": 0.363,
+  "two-pointers": 0.34,
+  "sliding-window": 0.368,
   "stack": 0.371,
   "binary-search": 0.186,
   "linked-list": 0.376,
@@ -1338,7 +1338,7 @@
   "tries": 0.2,
   "heap-priority-queue": 0.2,
   "backtracking": 0.2,
-  "graphs": 0.619,
+  "graphs": 0.624,
   "advanced-graphs": 0.2,
   "1-d-dp": 0.527,
   "2-d-dp": 0.2,

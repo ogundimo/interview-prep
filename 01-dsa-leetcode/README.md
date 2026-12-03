@@ -20,8 +20,8 @@ Solutions sorted by **pattern**, in [NeetCode roadmap](https://neetcode.io/roadm
 | # | Pattern | Entries | NeetCode 150 | Median time | Within target | Weakness |
 |---:|---|---:|---|---:|---:|---:|
 | 01 | [Arrays & Hashing](01-arrays-hashing/README.md) | 8 | `###.......` 3/9 | 18m | 83% | 0.17 |
-| 02 | [Two Pointers](02-two-pointers/README.md) | 13 | `########..` 4/5 | 46m | 0% | 0.33 |
-| 03 | [Sliding Window](03-sliding-window/README.md) | 4 | `###.......` 2/6 | 28m | 50% | 0.36 |
+| 02 | [Two Pointers](02-two-pointers/README.md) | 13 | `########..` 4/5 | 46m | 0% | 0.34 |
+| 03 | [Sliding Window](03-sliding-window/README.md) | 4 | `###.......` 2/6 | 28m | 50% | 0.37 |
 | 04 | [Stack](04-stack/README.md) | 4 | `###.......` 2/7 | 30m | 33% | 0.37 |
 | 05 | [Binary Search](05-binary-search/README.md) | 4 | `#.........` 1/7 | 7.5m | 100% | 0.19 |
 | 06 | [Linked List](06-linked-list/README.md) | 7 | `####......` 4/11 | 28m | 50% | 0.38 |
