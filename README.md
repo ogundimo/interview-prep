@@ -3,39 +3,37 @@
 My technical interview preparation in one place: LeetCode by pattern, system design, online assessments, behavioral stories, CS fundamentals and mock interviews. Every attempt is **timed** and scheduled for **spaced-repetition review**, and this dashboard is regenerated from the data on every push and once a day.
 
 <!-- prep:dashboard:start -->
-![solved](https://img.shields.io/badge/solved-71-2a78d6?style=flat-square) ![NeetCode 150](https://img.shields.io/badge/NeetCode_150-25%2F150-6250d6?style=flat-square) ![due today](https://img.shields.io/badge/due_today-73-eb6834?style=flat-square) ![within target](https://img.shields.io/badge/within_target-52%25-1baf7a?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--05-52514e?style=flat-square)
+![solved](https://img.shields.io/badge/solved-71-2a78d6?style=flat-square) ![NeetCode 150](https://img.shields.io/badge/NeetCode_150-25%2F150-6250d6?style=flat-square) ![due today](https://img.shields.io/badge/due_today-73-eb6834?style=flat-square) ![within target](https://img.shields.io/badge/within_target-52%25-1baf7a?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--06-52514e?style=flat-square)
 
 | Solved | Easy / Med / Hard | NeetCode 150 | Due today | Overdue | Avg time vs target | Next mock | Next interview |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **71** | 53 / 17 / 1 | `##........` 25 | **1** | 72 | 0.96x target (29 timed) | none scheduled | none yet |
+| **71** | 53 / 17 / 1 | `##........` 25 | **0** | 73 | 0.96x target (29 timed) | none scheduled | none yet |
 
 ### Focus next
 
-1. **[Graphs](01-dsa-leetcode/11-graphs/README.md)** (score 0.62): median 1.1x target, 100% of reviews regressed, untouched 23d
-1. **[1-D Dynamic Programming](01-dsa-leetcode/13-1-d-dp/README.md)** (score 0.53): 50% fail/hint rate, median 1.3x target, untouched 27d
-1. **[Sliding Window](01-dsa-leetcode/03-sliding-window/README.md)** (score 0.38): 33% fail/hint rate, median 1.1x target, untouched 21d
+1. **[Graphs](01-dsa-leetcode/11-graphs/README.md)** (score 0.62): median 1.1x target, 100% of reviews regressed, untouched 24d
+1. **[1-D Dynamic Programming](01-dsa-leetcode/13-1-d-dp/README.md)** (score 0.53): 50% fail/hint rate, median 1.3x target, untouched 28d
+1. **[Sliding Window](01-dsa-leetcode/03-sliding-window/README.md)** (score 0.38): 33% fail/hint rate, median 1.1x target, untouched 22d
 
 **Slowest patterns (median time / target):** 1-D Dynamic Programming 1.32x · Stack 1.18x · Two Pointers 1.16x
 
-### Due today (1)
+### Due today (0)
+
+_Nothing._
+
+### Overdue (73)
 
 | Item | Type | Due | Last result |
 |---|---|---|---|
-| [1768. Merge Strings Alternately](01-dsa-leetcode/02-two-pointers/1768-merge-strings-alternately.md) | lc | today | solved, - |
-
-### Overdue (72)
-
-| Item | Type | Due | Last result |
-|---|---|---|---|
-| [739. Daily Temperatures](01-dsa-leetcode/04-stack/0739-daily-temperatures.md) | lc | 27d late | solved, 21m |
-| [704. Binary Search](01-dsa-leetcode/05-binary-search/0704-binary-search.md) | lc | 26d late | solved, 6.0m |
-| [322. Coin Change](01-dsa-leetcode/13-1-d-dp/0322-coin-change.md) | lc | 26d late | solved, 28m |
-| [42. Trapping Rain Water](01-dsa-leetcode/02-two-pointers/0042-trapping-rain-water.md) | lc | 22d late | solved, 41m |
-| [102. Binary Tree Level Order Traversal](01-dsa-leetcode/07-trees/0102-binary-tree-level-order-traversal.md) | lc | 22d late | solved, 13m |
-| [200. Number of Islands](01-dsa-leetcode/11-graphs/0200-number-of-islands.md) | lc | 22d late | needed hints, 28m |
-| [146. LRU Cache](01-dsa-leetcode/06-linked-list/0146-lru-cache.md) | lc | 21d late | solved, 23m |
-| [Caching](02-system-design/concepts/caching.md) | concept | 21d late | solved, 7.0m |
-| _+64 more:_ `prep due` | | | |
+| [739. Daily Temperatures](01-dsa-leetcode/04-stack/0739-daily-temperatures.md) | lc | 28d late | solved, 21m |
+| [704. Binary Search](01-dsa-leetcode/05-binary-search/0704-binary-search.md) | lc | 27d late | solved, 6.0m |
+| [322. Coin Change](01-dsa-leetcode/13-1-d-dp/0322-coin-change.md) | lc | 27d late | solved, 28m |
+| [42. Trapping Rain Water](01-dsa-leetcode/02-two-pointers/0042-trapping-rain-water.md) | lc | 23d late | solved, 41m |
+| [102. Binary Tree Level Order Traversal](01-dsa-leetcode/07-trees/0102-binary-tree-level-order-traversal.md) | lc | 23d late | solved, 13m |
+| [200. Number of Islands](01-dsa-leetcode/11-graphs/0200-number-of-islands.md) | lc | 23d late | needed hints, 28m |
+| [146. LRU Cache](01-dsa-leetcode/06-linked-list/0146-lru-cache.md) | lc | 22d late | solved, 23m |
+| [Caching](02-system-design/concepts/caching.md) | concept | 22d late | solved, 7.0m |
+| _+65 more:_ `prep due` | | | |
 
 ### Speed
 
