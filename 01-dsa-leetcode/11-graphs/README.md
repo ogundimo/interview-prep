@@ -4,7 +4,7 @@
 
 > BFS/DFS over grids or adjacency lists, topological sort, union-find. Signals: *islands, prerequisites, connected*.
 
-**NeetCode 150:** 1/13 · **Entries here:** 1 · **Weakness score:** 0.62 (median 1.1x target, 100% of reviews regressed, untouched 26d)
+**NeetCode 150:** 1/13 · **Entries here:** 1 · **Weakness score:** 0.62 (median 1.1x target, 100% of reviews regressed, untouched 27d)
 
 ## Problems
 
