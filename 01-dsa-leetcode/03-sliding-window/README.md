@@ -4,7 +4,7 @@
 
 > Contiguous subarray/substring with a constraint; grow right, shrink left. Signals: *longest/shortest substring, at most k*.
 
-**NeetCode 150:** 3/6 · **Entries here:** 5 · **Weakness score:** 0.34 (30% fail/hint rate, untouched 25d)
+**NeetCode 150:** 3/6 · **Entries here:** 5 · **Weakness score:** 0.35 (38% fail/hint rate, untouched 26d)
 
 ## Problems
 
