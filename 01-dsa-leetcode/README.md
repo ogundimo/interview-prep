@@ -29,7 +29,7 @@ Solutions sorted by **pattern**, in [NeetCode roadmap](https://neetcode.io/roadm
 | 08 | [Tries](08-tries/README.md) | 1 | `..........` 0/3 | - | - | 0.20 |
 | 09 | [Heap / Priority Queue](09-heap-priority-queue/README.md) | 0 | `..........` 0/7 | - | - | 0.20 |
 | 10 | [Backtracking](10-backtracking/README.md) | 0 | `..........` 0/9 | - | - | 0.20 |
-| 11 | [Graphs](11-graphs/README.md) | 1 | `#.........` 1/13 | 28m | 33% | 0.62 |
+| 11 | [Graphs](11-graphs/README.md) | 1 | `#.........` 1/13 | 28m | 33% | 0.67 |
 | 12 | [Advanced Graphs](12-advanced-graphs/README.md) | 0 | `..........` 0/6 | - | - | 0.20 |
 | 13 | [1-D Dynamic Programming](13-1-d-dp/README.md) | 5 | `##........` 2/12 | 33m | 0% | 0.53 |
 | 14 | [2-D Dynamic Programming](14-2-d-dp/README.md) | 0 | `..........` 0/11 | - | - | 0.20 |
