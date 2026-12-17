@@ -4,7 +4,7 @@
 
 > Nested or 'next greater' structure; monotonic stack for spans. Signals: *parentheses, next warmer, histogram*.
 
-**NeetCode 150:** 2/7 · **Entries here:** 4 · **Weakness score:** 0.27 (median 1.0x target, untouched 41d)
+**NeetCode 150:** 2/7 · **Entries here:** 4 · **Weakness score:** 0.22 (untouched 42d)
 
 ## Problems
 

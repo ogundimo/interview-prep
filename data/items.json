@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "items": [
   {
    "id": "concept-caching",
@@ -1331,7 +1331,7 @@
   "arrays-hashing": 0.167,
   "two-pointers": 0.34,
   "sliding-window": 0.457,
-  "stack": 0.268,
+  "stack": 0.215,
   "binary-search": 0.186,
   "linked-list": 0.376,
   "trees": 0.173,
