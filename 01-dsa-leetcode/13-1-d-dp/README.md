@@ -4,7 +4,7 @@
 
 > State depends on a few previous states. Signals: *ways to, min cost, max profit, can you reach*.
 
-**NeetCode 150:** 2/12 · **Entries here:** 5 · **Weakness score:** 0.18 (untouched 43d)
+**NeetCode 150:** 2/12 · **Entries here:** 5 · **Weakness score:** 0.18 (untouched 44d)
 
 ## Problems
 
