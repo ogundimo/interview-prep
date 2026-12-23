@@ -24,7 +24,7 @@ Solutions sorted by **pattern**, in [NeetCode roadmap](https://neetcode.io/roadm
 | 03 | [Sliding Window](03-sliding-window/README.md) | 4 | `###.......` 2/6 | 28m | 50% | 0.57 |
 | 04 | [Stack](04-stack/README.md) | 4 | `###.......` 2/7 | 30m | 33% | 0.17 |
 | 05 | [Binary Search](05-binary-search/README.md) | 4 | `#.........` 1/7 | 7.5m | 100% | 0.19 |
-| 06 | [Linked List](06-linked-list/README.md) | 7 | `####......` 4/11 | 28m | 50% | 0.38 |
+| 06 | [Linked List](06-linked-list/README.md) | 7 | `####......` 4/11 | 28m | 50% | 0.23 |
 | 07 | [Trees](07-trees/README.md) | 14 | `###.......` 4/15 | 16m | 100% | 0.17 |
 | 08 | [Tries](08-tries/README.md) | 1 | `..........` 0/3 | - | - | 0.20 |
 | 09 | [Heap / Priority Queue](09-heap-priority-queue/README.md) | 0 | `..........` 0/7 | - | - | 0.20 |
