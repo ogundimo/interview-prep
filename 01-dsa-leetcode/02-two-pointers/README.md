@@ -4,7 +4,7 @@
 
 > Sorted input or symmetric checks; move pointers inward/outward. Signals: *pair sum, palindrome, in-place*.
 
-**NeetCode 150:** 4/5 · **Entries here:** 13 · **Weakness score:** 0.22 (median 1.0x target, untouched 42d)
+**NeetCode 150:** 4/5 · **Entries here:** 13 · **Weakness score:** 0.12 (untouched 43d)
 
 ## Problems
 

@@ -3,7 +3,7 @@
 My technical interview preparation in one place: LeetCode by pattern, system design, online assessments, behavioral stories, CS fundamentals and mock interviews. Every attempt is **timed** and scheduled for **spaced-repetition review**, and this dashboard is regenerated from the data on every push and once a day.
 
 <!-- prep:dashboard:start -->
-![solved](https://img.shields.io/badge/solved-71-2a78d6?style=flat-square) ![NeetCode 150](https://img.shields.io/badge/NeetCode_150-25%2F150-6250d6?style=flat-square) ![due today](https://img.shields.io/badge/due_today-74-eb6834?style=flat-square) ![within target](https://img.shields.io/badge/within_target-52%25-1baf7a?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--24-52514e?style=flat-square)
+![solved](https://img.shields.io/badge/solved-71-2a78d6?style=flat-square) ![NeetCode 150](https://img.shields.io/badge/NeetCode_150-25%2F150-6250d6?style=flat-square) ![due today](https://img.shields.io/badge/due_today-74-eb6834?style=flat-square) ![within target](https://img.shields.io/badge/within_target-52%25-1baf7a?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--25-52514e?style=flat-square)
 
 | Solved | Easy / Med / Hard | NeetCode 150 | Due today | Overdue | Avg time vs target | Next mock | Next interview |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -11,9 +11,7 @@ My technical interview preparation in one place: LeetCode by pattern, system des
 
 ### Focus next
 
-1. **[Graphs](01-dsa-leetcode/11-graphs/README.md)** (score 0.72): 50% fail/hint rate, median 1.1x target, 100% of reviews regressed, untouched 42d
-1. **[Sliding Window](01-dsa-leetcode/03-sliding-window/README.md)** (score 0.57): 75% fail/hint rate, median 1.3x target, untouched 40d
-1. **[Two Pointers](01-dsa-leetcode/02-two-pointers/README.md)** (score 0.22): median 1.0x target, untouched 42d
+1. **[Sliding Window](01-dsa-leetcode/03-sliding-window/README.md)** (score 0.57): 75% fail/hint rate, median 1.3x target, untouched 41d
 
 **Slowest patterns (median time / target):** 1-D Dynamic Programming 1.32x · Stack 1.18x · Two Pointers 1.16x
 
@@ -25,14 +23,14 @@ _Nothing._
 
 | Item | Type | Due | Last result |
 |---|---|---|---|
-| [739. Daily Temperatures](01-dsa-leetcode/04-stack/0739-daily-temperatures.md) | lc | 46d late | solved, 21m |
-| [704. Binary Search](01-dsa-leetcode/05-binary-search/0704-binary-search.md) | lc | 45d late | solved, 6.0m |
-| [322. Coin Change](01-dsa-leetcode/13-1-d-dp/0322-coin-change.md) | lc | 45d late | solved, 28m |
-| [42. Trapping Rain Water](01-dsa-leetcode/02-two-pointers/0042-trapping-rain-water.md) | lc | 41d late | solved, 41m |
-| [102. Binary Tree Level Order Traversal](01-dsa-leetcode/07-trees/0102-binary-tree-level-order-traversal.md) | lc | 41d late | solved, 13m |
-| [200. Number of Islands](01-dsa-leetcode/11-graphs/0200-number-of-islands.md) | lc | 41d late | needed hints, 28m |
-| [146. LRU Cache](01-dsa-leetcode/06-linked-list/0146-lru-cache.md) | lc | 40d late | solved, 23m |
-| [Caching](02-system-design/concepts/caching.md) | concept | 40d late | solved, 7.0m |
+| [739. Daily Temperatures](01-dsa-leetcode/04-stack/0739-daily-temperatures.md) | lc | 47d late | solved, 21m |
+| [704. Binary Search](01-dsa-leetcode/05-binary-search/0704-binary-search.md) | lc | 46d late | solved, 6.0m |
+| [322. Coin Change](01-dsa-leetcode/13-1-d-dp/0322-coin-change.md) | lc | 46d late | solved, 28m |
+| [42. Trapping Rain Water](01-dsa-leetcode/02-two-pointers/0042-trapping-rain-water.md) | lc | 42d late | solved, 41m |
+| [102. Binary Tree Level Order Traversal](01-dsa-leetcode/07-trees/0102-binary-tree-level-order-traversal.md) | lc | 42d late | solved, 13m |
+| [200. Number of Islands](01-dsa-leetcode/11-graphs/0200-number-of-islands.md) | lc | 42d late | needed hints, 28m |
+| [146. LRU Cache](01-dsa-leetcode/06-linked-list/0146-lru-cache.md) | lc | 41d late | solved, 23m |
+| [Caching](02-system-design/concepts/caching.md) | concept | 41d late | solved, 7.0m |
 | _+66 more:_ `prep due` | | | |
 
 ### Speed
@@ -60,7 +58,7 @@ _Nothing._
 | Pattern | Solved | NeetCode 150 | Avg | Median | Within target | First / review | Weakness |
 |---|---:|---|---:|---:|---:|---|---:|
 | [Arrays & Hashing](01-dsa-leetcode/01-arrays-hashing/README.md) | 8 | `###.......` 3/9 | 18m | 18m | 83% | 24m / 15m | 0.17 |
-| [Two Pointers](01-dsa-leetcode/02-two-pointers/README.md) | 13 | `########..` 4/5 | 46m | 46m | 0% | 52m / 41m | 0.22 |
+| [Two Pointers](01-dsa-leetcode/02-two-pointers/README.md) | 13 | `########..` 4/5 | 46m | 46m | 0% | 52m / 41m | 0.12 |
 | [Sliding Window](01-dsa-leetcode/03-sliding-window/README.md) | 4 | `###.......` 2/6 | 31m | 28m | 50% | 43m / 25m | 0.57 |
 | [Stack](01-dsa-leetcode/04-stack/README.md) | 4 | `###.......` 2/7 | 28m | 30m | 33% | 33m / 25m | 0.17 |
 | [Binary Search](01-dsa-leetcode/05-binary-search/README.md) | 4 | `#.........` 1/7 | 7.5m | 7.5m | 100% | 9.0m / 6.0m | 0.19 |
@@ -69,7 +67,7 @@ _Nothing._
 | [Tries](01-dsa-leetcode/08-tries/README.md) | 1 | `..........` 0/3 | - | - | - | - | 0.20 |
 | [Heap / Priority Queue](01-dsa-leetcode/09-heap-priority-queue/README.md) | 0 | `..........` 0/7 | - | - | - | - | 0.20 |
 | [Backtracking](01-dsa-leetcode/10-backtracking/README.md) | 0 | `..........` 0/9 | - | - | - | - | 0.20 |
-| [Graphs](01-dsa-leetcode/11-graphs/README.md) | 1 | `#.........` 1/13 | 27m | 28m | 33% | 22m / 30m | 0.72 |
+| [Graphs](01-dsa-leetcode/11-graphs/README.md) | 1 | `#.........` 1/13 | 27m | 28m | 33% | 22m / 30m | 0.19 |
 | [Advanced Graphs](01-dsa-leetcode/12-advanced-graphs/README.md) | 0 | `..........` 0/6 | - | - | - | - | 0.20 |
 | [1-D Dynamic Programming](01-dsa-leetcode/13-1-d-dp/README.md) | 5 | `##........` 2/12 | 34m | 33m | 0% | 40m / 30m | 0.18 |
 | [2-D Dynamic Programming](01-dsa-leetcode/14-2-d-dp/README.md) | 0 | `..........` 0/11 | - | - | - | - | 0.20 |
